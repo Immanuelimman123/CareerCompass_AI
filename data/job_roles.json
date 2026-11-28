@@ -1,0 +1,93 @@
+
+[
+    {
+        "role": "Python Developer",
+        "domain": "Software Development",
+        "skills": ["Python", "SQL", "Git", "Flask", "REST API"],
+        "description": "Develop backend applications and automation solutions."
+    },
+    {
+        "role": "Frontend Developer",
+        "domain": "Web Development",
+        "skills": ["HTML", "CSS", "JavaScript", "React", "Git"],
+        "description": "Build responsive and interactive web interfaces."
+    },
+    {
+        "role": "Backend Developer",
+        "domain": "Web Development",
+        "skills": ["Python", "SQL", "FastAPI", "REST API", "Docker"],
+        "description": "Develop server-side applications and APIs."
+    },
+    {
+        "role": "Full Stack Developer",
+        "domain": "Web Development",
+        "skills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB", "Git"],
+        "description": "Build complete frontend and backend applications."
+    },
+    {
+        "role": "Data Analyst",
+        "domain": "Data Science",
+        "skills": ["Python", "SQL", "Excel", "Pandas", "Power BI"],
+        "description": "Analyze data and generate business insights."
+    },
+    {
+        "role": "Data Scientist",
+        "domain": "Data Science",
+        "skills": ["Python", "Statistics", "Pandas", "NumPy", "Machine Learning", "SQL"],
+        "description": "Develop predictive models and extract insights from data."
+    },
+    {
+        "role": "Machine Learning Engineer",
+        "domain": "Artificial Intelligence",
+        "skills": ["Python", "Machine Learning", "Deep Learning", "Scikit-learn", "TensorFlow", "Docker"],
+        "description": "Build and deploy machine learning systems."
+    },
+    {
+        "role": "Generative AI Engineer",
+        "domain": "Artificial Intelligence",
+        "skills": ["Python", "LLM", "Prompt Engineering", "RAG", "LangChain", "Vector Database"],
+        "description": "Develop intelligent generative AI applications."
+    },
+    {
+        "role": "Agentic AI Engineer",
+        "domain": "Artificial Intelligence",
+        "skills": ["Python", "LLM", "LangGraph", "MCP", "LangChain", "Prompt Engineering"],
+        "description": "Build autonomous AI agents and tool-connected workflows."
+    },
+    {
+        "role": "Cloud Engineer",
+        "domain": "Cloud Computing",
+        "skills": ["Linux", "AWS", "Networking", "Docker", "Python"],
+        "description": "Develop and manage cloud infrastructure."
+    },
+    {
+        "role": "DevOps Engineer",
+        "domain": "Cloud Computing",
+        "skills": ["Linux", "Git", "Docker", "Kubernetes", "CI/CD", "AWS"],
+        "description": "Automate software deployment and infrastructure operations."
+    },
+    {
+        "role": "Cybersecurity Analyst",
+        "domain": "Cybersecurity",
+        "skills": ["Networking", "Linux", "Python", "Ethical Hacking", "Security"],
+        "description": "Identify security threats and protect information systems."
+    },
+    {
+        "role": "Java Developer",
+        "domain": "Software Development",
+        "skills": ["Java", "OOP", "SQL", "Spring Boot", "Git"],
+        "description": "Develop enterprise-level software applications."
+    },
+    {
+        "role": "Software Test Engineer",
+        "domain": "Software Testing",
+        "skills": ["Python", "SQL", "Manual Testing", "Selenium", "API Testing"],
+        "description": "Ensure software quality through manual and automated testing."
+    },
+    {
+        "role": "Data Engineer",
+        "domain": "Data Science",
+        "skills": ["Python", "SQL", "ETL", "Apache Spark", "AWS", "Data Warehousing"],
+        "description": "Build and maintain scalable data pipelines."
+    }
+]
