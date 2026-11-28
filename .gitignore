@@ -3,8 +3,9 @@
 .env.*
 
 # Virtual environment
-venv/
-.venv/
+.env
+.env.*
+!.env.example
 
 # Python cache
 __pycache__/
